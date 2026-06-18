@@ -1,3 +1,5 @@
+> Fork note: this is TAGISWILD's fork of `blacknon/lssh`, kept for reference and exploration. Upstream documentation continues below.
+
 [![Go Report Card](https://goreportcard.com/badge/github.com/blacknon/lssh)](https://goreportcard.com/report/github.com/blacknon/lssh)
 [![Version](https://img.shields.io/badge/version-0.10.0-2ea44f)](./internal/version/main.go)
 [![Go](https://img.shields.io/badge/go-1.25.1-00ADD8?logo=go)](./go.mod)
